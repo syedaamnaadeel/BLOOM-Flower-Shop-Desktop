@@ -98,7 +98,7 @@ public:
         auto* mid = new QHBoxLayout; mid->addWidget(card); root->addLayout(mid);
         auto* body = new QVBoxLayout(card);
         label("BLOOM 🌸", "logo", body);
-        label("Where Every Flower Tells a Story.<br><small>Made by Syeda Amna Adeel (BCS 112F) &amp; Nabiha Kamran (BCS 143F)</small>", "banner", body);
+        label("Where Every Flower Tells a Story.<br><small>Made by Syeda Amna Adeel (BCS 112F) &amp; Nabiha Kamran (BCS 143F) &amp;Anum akhter (BCS 253)</small>", "banner", body);
         menu = new QWidget; auto* m = new QHBoxLayout(menu); body->addWidget(menu);
         auto *toFlowers = button("Bouquet Builder", m), *toCart = button("Cart", m), *toOrders = button("Orders", m), *out = button("Sign out", m);
         pages = new QStackedWidget; body->addWidget(pages);
