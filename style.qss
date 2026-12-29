@@ -1,0 +1,11 @@
+/* Qt Style Sheet: CSS syntax. Change colours and fonts here. */
+#window { background: #f3e9f7; }
+QWidget { color: #34204a; font-size: 14px; }
+#card { background: #fffafb; border: 1px solid #f7c8d9; border-radius: 14px; }
+#logo { font-family: Georgia; font-size: 34px; font-weight: bold; border-bottom: 3px solid #b83b6e; }
+#banner { background: #b83b6e; color: white; font-size: 18px; padding: 12px; }
+QPushButton { background: #b83b6e; color: white; border: none; border-radius: 6px; padding: 9px 16px; font-weight: bold; }
+QPushButton:hover { background: #d0527f; }
+QLineEdit, QComboBox, QTableWidget, QListWidget { background: white; border: 1px solid #d9c7f0; border-radius: 6px; padding: 7px; }
+QLineEdit:focus { border: 2px solid #b83b6e; }
+#hint { color: #7a6a8a; font-size: 12px; }
