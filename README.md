@@ -1,5 +1,5 @@
 # BLOOM – Flower Shop (C++ / Qt desktop app)
-Team: Syeda Amna Adeel (BCS 112F), Nabiha Kamran (BCS 143F)
+Team: Syeda Amna Adeel (BCS 112F), Nabiha Kamran (BCS 143F) & Anum Akhter (BCS 253f)
 
 ## Run
 1. Install Qt from qt.io (include Qt Creator and a compiler such as MinGW on Windows).
